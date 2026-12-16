@@ -788,7 +788,7 @@ if ( ! class_exists( 'WC_Emailchef_Handler' ) ) {
 
 			$list_id = wc_ec_get_option_value( "list" );
 
-			if ( ! current_user_can( 'manage_options' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_manual_sync' ) ) {
+			if ( ! current_user_can( 'manage_woocommerce' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_manual_sync' ) ) {
 				$response = [
 					'type' => 'error',
 					'text' => __( 'Invalid request', 'emailchef-for-woocommerce' )
@@ -834,7 +834,7 @@ if ( ! class_exists( 'WC_Emailchef_Handler' ) ) {
 		}
 
 		public function initial_sync_status() {
-			if ( ! current_user_can( 'manage_options' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_manual_sync' ) ) {
+			if ( ! current_user_can( 'manage_woocommerce' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_manual_sync' ) ) {
 				wp_send_json_error( array( 'message' => __( 'Invalid request', 'emailchef-for-woocommerce' ) ), 403 );
 			}
 			$job = get_option( WC_Emailchef_Initial_Sync::OPTION );
@@ -845,7 +845,7 @@ if ( ! class_exists( 'WC_Emailchef_Handler' ) ) {
 		}
 
 		public function initial_sync_batch_size() {
-			if ( ! current_user_can( 'manage_options' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_manual_sync' ) ) {
+			if ( ! current_user_can( 'manage_woocommerce' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_manual_sync' ) ) {
 				wp_send_json_error( array( 'message' => __( 'Invalid request', 'emailchef-for-woocommerce' ) ), 403 );
 			}
 			$value = isset( $_POST['batch_size'] ) ? wp_unslash( $_POST['batch_size'] ) : '';
@@ -1210,7 +1210,7 @@ if ( ! class_exists( 'WC_Emailchef_Handler' ) ) {
 		}
 
 		private function verify_abandoned_carts_request() {
-			if ( ! current_user_can( 'manage_options' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_abandoned_carts' ) ) {
+			if ( ! current_user_can( 'manage_woocommerce' ) || ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ) ), 'emailchef_abandoned_carts' ) ) {
 				wp_send_json_error( array( 'message' => __( 'Invalid request', 'emailchef-for-woocommerce' ) ), 403 );
 			}
 		}
