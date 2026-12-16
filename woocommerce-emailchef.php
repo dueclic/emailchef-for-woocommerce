@@ -7,9 +7,9 @@
 * Author URI: https://www.emailchef.com
 * Version: 6.1.1
 * Requires at least: 7.1.3
-* Tested up to: 7.1
+* Tested up to: 7.2
 * WC requires at least: 11.2.1
-* WC tested up to: 11.2
+* WC tested up to: 11.3
 * Text Domain: emailchef-for-woocommerce
 * Domain Path: /languages/
 * License: GPL v2

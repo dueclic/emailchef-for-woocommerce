@@ -3,10 +3,10 @@
 Contributors: emailchef,dueclic 
 Tags: emailchef,newsletter,woocommerce,ecommerce,email 
 Requires at least: 7.1.3
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 6.1.1
 WC requires at least: 11.2.1
-WC tested up to: 11.2
+WC tested up to: 11.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
