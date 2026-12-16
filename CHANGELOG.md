@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [6.1.2](https://github.com/dueclic/emailchef-for-woocommerce/compare/6.1.1...6.1.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* let shop managers run the initial sync and view abandoned carts ([d8acecc](https://github.com/dueclic/emailchef-for-woocommerce/commit/d8acecc12cd30df88d8d093ff79fdf24be84af5c))
+
 ## [6.1.1](https://github.com/dueclic/emailchef-for-woocommerce/compare/6.1.0...6.1.1) (2026-11-27)
 
 

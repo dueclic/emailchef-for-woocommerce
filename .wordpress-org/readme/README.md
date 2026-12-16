@@ -4,7 +4,7 @@ Contributors: emailchef,dueclic
 Tags: emailchef,newsletter,woocommerce,ecommerce,email 
 Requires at least: 7.1.3
 Tested up to: 7.2
-Stable tag: 6.1.1
+Stable tag: 6.1.2
 WC requires at least: 11.2.1
 WC tested up to: 11.3
 License: GPLv2 or later
@@ -97,6 +97,9 @@ add_filter('emailchef_abandoned_cart_retention_days', 'emailchef_abandoned_cart_
 </code>
 
 == Changelog ==
+= 6.1.2 =
+* Fix: let shop managers run the initial sync and view abandoned carts
+* Tweak: tested up to WordPress 7.2 and WooCommerce 11.3
 = 6.1.1 =
 * Fix: keep the abandoned carts history pagination inside the dialog
 = 6.1.0 =
